@@ -1,9 +1,7 @@
 # 🎯 About Me:
 ![Banner](Blue.png)
 
-🔭 I’m currently working on improving my 'Skills'<br>
-🌱 I’m currently learning Few Languages<br>
-📫 How to reach me madhavareddybalajiviswanadh@gmail.com<br>
+📫 How to reach me balajiviswanadh04@gmail.com<br>
 
 
 ## 🌐 Socials:
